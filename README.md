@@ -28,9 +28,6 @@ Shot-based peak detection
 
 This allows solving circuits up to very large qubit counts efficiently.
 
-⚙️ Installation
-pip install -r requirements.txt
-
 ▶️ Usage
 python solver/solve_peak.py circuits/P2_small_bump.qasm
 
